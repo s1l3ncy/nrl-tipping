@@ -1,8 +1,8 @@
 {
-  "sydney": "2026-11-30 19:35:24 AEDT",
-  "utc": "2026-11-30T08:35:24+00:00",
+  "sydney": "2026-12-01 13:22:49 AEDT",
+  "utc": "2026-12-01T02:22:49+00:00",
   "trigger": "schedule",
-  "runNumber": "781",
+  "runNumber": "782",
   "playersRated": 526,
   "playersRatedFullName": 526,
   "clubsWithLineups": 2,
@@ -14,11 +14,11 @@
   "fixturesWithTz": 1,
   "fixturesWithVenue": 1,
   "changeEntries": 0,
-  "changesSince": "2026-11-30T12:38:48+11:00",
+  "changesSince": "2026-11-30T19:35:22+11:00",
   "dataRound": 31,
   "oddsApiState": "ok",
-  "oddsApiRemaining": 423,
-  "oddsApiUsed": 77,
+  "oddsApiRemaining": 499,
+  "oddsApiUsed": 1,
   "oddsApiHttp": 200,
   "oddsApiBookQuotes": 0
 }
