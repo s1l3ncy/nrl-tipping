@@ -152,7 +152,7 @@ window.NRL_PLAYERS = {
   "griffin neame": {"pos": "Prop", "pct": 52.7},
   "haizyn mellars": {"pos": "Winger", "pct": 30.2},
   "hame sele": {"pos": "Lock", "pct": 32.6},
-  "hamish stewart": {"pos": "Second-row", "pct": 50.2},
+  "hamish stewart": {"pos": "Second-row", "pct": 50.0},
   "hamiso tabuai fidow": {"pos": "Fullback", "pct": 70.0},
   "hamiso tabuai-fidow": {"pos": "Fullback", "pct": 70.0},
   "harrison edwards": {"pos": "Prop", "pct": 35.0},
