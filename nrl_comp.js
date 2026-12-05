@@ -8,7 +8,7 @@ window.NRL_COMP = {
  "round": 31,
  "roundIndexed": true,
  "finishRound": 31,
- "fetched": "2026-12-05T02:05:39+00:00",
+ "fetched": "2026-12-05T07:56:44+00:00",
  "members": [
   {
    "name": "Wombat",
