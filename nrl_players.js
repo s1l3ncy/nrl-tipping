@@ -453,7 +453,7 @@ window.NRL_PLAYERS = {
   "sualauvi faalogo": {"pos": "Fullback", "pct": 60.1},
   "sunia turuva": {"pos": "Winger", "pct": 62.6},
   "taine tuaupiki": {"pos": "Fullback", "pct": 51.3},
-  "tallis duncan": {"pos": "Second-row", "pct": 75.2},
+  "tallis duncan": {"pos": "Second-row", "pct": 75.3},
   "tallyn da silva": {"pos": "Hooker", "pct": 52.9},
   "tanah boyd": {"pos": "Halfback", "pct": 61.2},
   "taniela paseka": {"pos": "Prop", "pct": 61.6},
