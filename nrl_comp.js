@@ -8,81 +8,12 @@ window.NRL_COMP = {
  "round": 31,
  "roundIndexed": true,
  "finishRound": 31,
- "fetched": "2026-12-07T01:29:44+00:00",
+ "fetched": "2026-12-07T08:25:28+00:00",
  "members": [
   {
    "name": "Wombat",
    "me": false,
-   "aff": {
-    "NEW": [
-     11,
-     27
-    ],
-    "NQL": [
-     18,
-     25
-    ],
-    "CAN": [
-     10,
-     24
-    ],
-    "STI": [
-     8,
-     24
-    ],
-    "MEL": [
-     7,
-     24
-    ],
-    "PAR": [
-     3,
-     24
-    ],
-    "NZW": [
-     19,
-     26
-    ],
-    "SYD": [
-     14,
-     27
-    ],
-    "BRI": [
-     5,
-     24
-    ],
-    "PEN": [
-     25,
-     26
-    ],
-    "CRO": [
-     15,
-     26
-    ],
-    "GLD": [
-     2,
-     24
-    ],
-    "MAN": [
-     21,
-     24
-    ],
-    "CBR": [
-     13,
-     24
-    ],
-    "DOL": [
-     18,
-     26
-    ],
-    "SOU": [
-     14,
-     25
-    ],
-    "WST": [
-     9,
-     24
-    ]
-   },
+   "aff": {},
    "rank": 1,
    "mv": "",
    "roundScore": 3,
@@ -155,122 +86,44 @@ window.NRL_COMP = {
     3
    ],
    "mpreds": [
-    6,
-    6,
-    6,
-    6,
-    6,
-    10,
-    6,
-    8,
-    8,
-    6,
-    8,
-    10,
-    10,
-    6,
-    6,
-    6,
-    10,
-    10,
-    6,
-    10,
-    6,
-    6,
-    10,
-    6,
-    6,
-    10,
-    6,
-    6,
-    12,
-    7,
-    6
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
    ],
-   "picks": {
-    "NEW-SYD": "SYD"
-   },
-   "beh": {
-    "a": 0.6619,
-    "b": 0.7483,
-    "loy": 4.0053,
-    "n": 212,
-    "hit": 0.783
-   }
+   "picks": {}
   },
   {
    "name": "Quokka",
    "me": true,
-   "aff": {
-    "NEW": [
-     13,
-     27
-    ],
-    "NQL": [
-     15,
-     25
-    ],
-    "CAN": [
-     15,
-     23
-    ],
-    "STI": [
-     3,
-     24
-    ],
-    "MEL": [
-     10,
-     24
-    ],
-    "PAR": [
-     4,
-     22
-    ],
-    "NZW": [
-     24,
-     26
-    ],
-    "SYD": [
-     26,
-     27
-    ],
-    "BRI": [
-     5,
-     23
-    ],
-    "PEN": [
-     18,
-     24
-    ],
-    "CRO": [
-     15,
-     26
-    ],
-    "GLD": [
-     1,
-     24
-    ],
-    "MAN": [
-     15,
-     24
-    ],
-    "CBR": [
-     10,
-     24
-    ],
-    "DOL": [
-     18,
-     26
-    ],
-    "SOU": [
-     11,
-     25
-    ],
-    "WST": [
-     6,
-     24
-    ]
-   },
+   "aff": {},
    "rank": 2,
    "mv": "",
    "roundScore": 3,
@@ -343,122 +196,44 @@ window.NRL_COMP = {
     3
    ],
    "mpreds": [
-    4,
     null,
-    4,
-    8,
-    8,
     null,
-    4,
-    4,
-    4,
-    4,
-    2,
-    4,
-    4,
-    4,
-    4,
-    4,
-    4,
-    4,
-    4,
-    4,
     null,
-    4,
-    4,
-    4,
-    4,
-    4,
-    4,
-    4,
-    2,
-    1,
-    4
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
    ],
-   "picks": {
-    "NEW-SYD": "SYD"
-   },
-   "beh": {
-    "a": 0.1249,
-    "b": 1.7489,
-    "loy": 3.2817,
-    "n": 209,
-    "hit": 0.8086
-   }
+   "picks": {}
   },
   {
    "name": "Bilby",
    "me": false,
-   "aff": {
-    "NEW": [
-     10,
-     27
-    ],
-    "NQL": [
-     10,
-     24
-    ],
-    "CAN": [
-     10,
-     24
-    ],
-    "STI": [
-     5,
-     24
-    ],
-    "MEL": [
-     13,
-     23
-    ],
-    "PAR": [
-     6,
-     24
-    ],
-    "NZW": [
-     18,
-     26
-    ],
-    "SYD": [
-     22,
-     26
-    ],
-    "BRI": [
-     9,
-     24
-    ],
-    "PEN": [
-     21,
-     25
-    ],
-    "CRO": [
-     19,
-     26
-    ],
-    "GLD": [
-     6,
-     23
-    ],
-    "MAN": [
-     11,
-     23
-    ],
-    "CBR": [
-     15,
-     24
-    ],
-    "DOL": [
-     13,
-     24
-    ],
-    "SOU": [
-     12,
-     25
-    ],
-    "WST": [
-     8,
-     24
-    ]
-   },
+   "aff": {},
    "rank": 3,
    "mv": "",
    "roundScore": 3,
@@ -531,122 +306,44 @@ window.NRL_COMP = {
     3
    ],
    "mpreds": [
-    10,
-    15,
-    2,
-    8,
     null,
-    10,
-    8,
-    6,
-    8,
-    6,
-    8,
-    8,
-    10,
-    8,
-    10,
-    10,
-    8,
-    8,
-    8,
-    8,
-    4,
-    10,
     null,
-    4,
     null,
-    8,
-    8,
-    8,
-    4,
     null,
-    10
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
    ],
-   "picks": {
-    "NEW-SYD": "SYD"
-   },
-   "beh": {
-    "a": 0.3685,
-    "b": 0.972,
-    "loy": 1.8594,
-    "n": 208,
-    "hit": 0.7019
-   }
+   "picks": {}
   },
   {
    "name": "Dingo",
    "me": false,
-   "aff": {
-    "MEL": [
-     13,
-     24
-    ],
-    "PAR": [
-     4,
-     24
-    ],
-    "NZW": [
-     20,
-     26
-    ],
-    "SYD": [
-     19,
-     27
-    ],
-    "BRI": [
-     8,
-     24
-    ],
-    "PEN": [
-     26,
-     26
-    ],
-    "CRO": [
-     15,
-     26
-    ],
-    "GLD": [
-     2,
-     24
-    ],
-    "MAN": [
-     12,
-     23
-    ],
-    "CBR": [
-     11,
-     23
-    ],
-    "DOL": [
-     16,
-     24
-    ],
-    "SOU": [
-     15,
-     24
-    ],
-    "WST": [
-     12,
-     23
-    ],
-    "NQL": [
-     12,
-     24
-    ],
-    "STI": [
-     2,
-     22
-    ],
-    "NEW": [
-     10,
-     25
-    ],
-    "CAN": [
-     9,
-     23
-    ]
-   },
+   "aff": {},
    "rank": 4,
    "mv": "",
    "roundScore": 3,
@@ -720,121 +417,43 @@ window.NRL_COMP = {
    ],
    "mpreds": [
     null,
-    27,
-    2,
-    15,
-    14,
-    10,
-    4,
-    8,
-    6,
-    20,
-    12,
     null,
-    16,
     null,
-    8,
     null,
-    14,
-    16,
-    16,
-    18,
-    14,
-    4,
-    16,
-    14,
-    8,
-    22,
-    16,
-    12,
-    12,
-    8,
-    14
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
    ],
-   "picks": {
-    "NEW-SYD": "SYD"
-   },
-   "beh": {
-    "a": 0.5627,
-    "b": 1.2484,
-    "loy": 3.0822,
-    "n": 206,
-    "hit": 0.7718
-   }
+   "picks": {}
   },
   {
    "name": "Emu",
    "me": false,
-   "aff": {
-    "NEW": [
-     12,
-     27
-    ],
-    "NQL": [
-     13,
-     25
-    ],
-    "CAN": [
-     14,
-     23
-    ],
-    "STI": [
-     3,
-     24
-    ],
-    "MEL": [
-     15,
-     24
-    ],
-    "PAR": [
-     4,
-     23
-    ],
-    "NZW": [
-     18,
-     26
-    ],
-    "SYD": [
-     26,
-     27
-    ],
-    "BRI": [
-     8,
-     23
-    ],
-    "PEN": [
-     20,
-     23
-    ],
-    "CRO": [
-     16,
-     25
-    ],
-    "GLD": [
-     2,
-     24
-    ],
-    "MAN": [
-     13,
-     23
-    ],
-    "CBR": [
-     9,
-     24
-    ],
-    "DOL": [
-     12,
-     24
-    ],
-    "SOU": [
-     14,
-     23
-    ],
-    "WST": [
-     7,
-     24
-    ]
-   },
+   "aff": {},
    "rank": 5,
    "mv": "",
    "roundScore": 3,
@@ -907,122 +526,44 @@ window.NRL_COMP = {
     3
    ],
    "mpreds": [
-    6,
-    12,
-    8,
-    10,
-    null,
-    14,
-    7,
-    8,
-    8,
-    8,
-    null,
-    8,
-    8,
-    8,
-    8,
-    12,
-    8,
-    null,
-    10,
     null,
     null,
-    2,
-    4,
-    2,
-    4,
-    5,
-    8,
-    2,
-    4,
-    6,
-    12
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
    ],
-   "picks": {
-    "NEW-SYD": "SYD"
-   },
-   "beh": {
-    "a": 0.3579,
-    "b": 1.14,
-    "loy": 3.3577,
-    "n": 206,
-    "hit": 0.7524
-   }
+   "picks": {}
   },
   {
    "name": "Galah",
    "me": false,
-   "aff": {
-    "NEW": [
-     19,
-     27
-    ],
-    "NQL": [
-     14,
-     25
-    ],
-    "CAN": [
-     20,
-     24
-    ],
-    "STI": [
-     6,
-     24
-    ],
-    "MEL": [
-     7,
-     24
-    ],
-    "PAR": [
-     1,
-     24
-    ],
-    "NZW": [
-     12,
-     26
-    ],
-    "SYD": [
-     8,
-     27
-    ],
-    "BRI": [
-     6,
-     24
-    ],
-    "PEN": [
-     25,
-     26
-    ],
-    "CRO": [
-     12,
-     26
-    ],
-    "GLD": [
-     4,
-     24
-    ],
-    "MAN": [
-     24,
-     24
-    ],
-    "CBR": [
-     14,
-     24
-    ],
-    "DOL": [
-     17,
-     26
-    ],
-    "SOU": [
-     14,
-     25
-    ],
-    "WST": [
-     9,
-     24
-    ]
-   },
+   "aff": {},
    "rank": 6,
    "mv": "",
    "roundScore": 0,
@@ -1095,48 +636,39 @@ window.NRL_COMP = {
     0
    ],
    "mpreds": [
-    4,
-    10,
-    0,
-    8,
-    1,
-    20,
-    4,
-    4,
-    4,
-    8,
-    8,
-    4,
-    8,
-    6,
-    4,
-    4,
-    4,
-    8,
-    10,
-    8,
-    4,
-    4,
-    8,
-    4,
-    18,
-    4,
-    4,
-    4,
-    4,
-    4,
-    4
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
    ],
-   "picks": {
-    "NEW-SYD": "NEW"
-   },
-   "beh": {
-    "a": 0.4354,
-    "b": 0.3274,
-    "loy": 5.1697,
-    "n": 212,
-    "hit": 0.8208
-   }
+   "picks": {}
   }
  ]
 };
