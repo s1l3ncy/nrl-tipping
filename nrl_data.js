@@ -11,7 +11,7 @@
 // Time-sensitive fields (odds, news) stay null unless the optional
 // --odds/--injuries dumps are supplied that week.
 window.NRL_DATA = {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "season": 2026,
   "round": 31,
   "roundName": "Grand Final",
@@ -484,7 +484,7 @@ window.NRL_DATA = {
     }
   ],
   "byeTeams": [],
-  "generatedAt": "2026-12-10T19:53:11+11:00",
+  "generatedAt": "2026-12-11T13:00:17+11:00",
   "changes": [],
-  "changesSince": "2026-12-10T19:35:53+11:00"
+  "changesSince": "2026-12-10T19:53:11+11:00"
 };
