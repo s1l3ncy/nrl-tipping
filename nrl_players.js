@@ -467,7 +467,7 @@ window.NRL_PLAYERS = {
   "tevita naufahu": {"pos": "Winger", "pct": 47.7},
   "tevita tatola": {"pos": "Prop", "pct": 52.4},
   "thomas cant": {"pos": "Second-row", "pct": 35.5},
-  "thomas dellow": {"pos": "Lock", "pct": 11.0},
+  "thomas dellow": {"pos": "Lock", "pct": 12.2},
   "thomas flegler": {"pos": "Prop", "pct": 63.3},
   "thomas fletcher": {"pos": "Second-row", "pct": 35.2},
   "thomas hazelton": {"pos": "Prop", "pct": 55.7},
