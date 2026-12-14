@@ -11,7 +11,7 @@
 // Time-sensitive fields (odds, news) stay null unless the optional
 // --odds/--injuries dumps are supplied that week.
 window.NRL_DATA = {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "season": 2026,
   "round": 31,
   "roundName": "Grand Final",
@@ -42,7 +42,7 @@ window.NRL_DATA = {
         "PF": 335,
         "PA": 193
       },
-      "news": "Nathan Cleary (Leg) — back Next Season; Blaize Talagi (Achilles) — back Next Season"
+      "news": "Nathan Cleary (Leg); Isaah Yeo (Pectoral); Blaize Talagi (Achilles) — back Next Season"
     },
     {
       "name": "Warriors",
@@ -68,7 +68,7 @@ window.NRL_DATA = {
         "PF": 371,
         "PA": 196
       },
-      "news": "Chanel Harris-Tavita (Hamstring); Will Warbrick (Achilles) — back Next Season; Tanah Boyd (ACL) — back Next Season; Jackson Ford (Ankle) — back Next Season"
+      "news": "Tanah Boyd (ACL) — back Next Season; Jackson Ford (Ankle) — back Next Season; Chanel Harris-Tavita (Hamstring) — back Next Season"
     },
     {
       "name": "Dolphins",
@@ -120,7 +120,7 @@ window.NRL_DATA = {
         "PF": 396,
         "PA": 309
       },
-      "news": "Blake Steep (ACL) — back Next Season; Lindsay Collins (Foot) — back Next Season"
+      "news": "Blake Steep (ACL) — back Round 1; Lindsay Collins (Foot) — back Next Season"
     },
     {
       "name": "Sharks",
@@ -146,7 +146,7 @@ window.NRL_DATA = {
         "PF": 320,
         "PA": 323
       },
-      "news": "Nicho Hynes (Concussion) — back Next Season; Braydon Trindall (Shoulder) — back Pre-Season Challenge"
+      "news": "Braydon Trindall (Shoulder) — back Pre-Season Challenge"
     },
     {
       "name": "Rabbitohs",
@@ -172,7 +172,7 @@ window.NRL_DATA = {
         "PF": 326,
         "PA": 304
       },
-      "news": "Euan Aitken (Shoulder) — back Next Season; Cody Walker (Calf) — back Next Season; Ashton Ward (Hamstring) — back Next Season"
+      "news": "Cody Walker (Calf) — back Next Season; Euan Aitken (Shoulder) — back Next Season"
     },
     {
       "name": "Knights",
@@ -198,7 +198,7 @@ window.NRL_DATA = {
         "PF": 422,
         "PA": 341
       },
-      "news": "Kalyn Ponga (Arm); Trey Mooney (Shoulder) — back Next Season; Dylan Brown (ACL) — back Next Season; Phoenix Crossland (Suspension) — back World Cup"
+      "news": "Dylan Brown (ACL); Trey Mooney (Shoulder) — back Next Season"
     },
     {
       "name": "Cowboys",
@@ -224,7 +224,7 @@ window.NRL_DATA = {
         "PF": 290,
         "PA": 311
       },
-      "news": "Jesse Ramien (Pectoral) — back Next Season"
+      "news": "Jesse Ramien (Pectoral) — back Round 1"
     },
     {
       "name": "Sea Eagles",
@@ -250,7 +250,7 @@ window.NRL_DATA = {
         "PF": 354,
         "PA": 277
       },
-      "news": "Luke Brooks (ACL) — back Next Season; Kobe Hetherington (Biceps) — back Next Season; Joey Walsh (Jaw) — back Next Season"
+      "news": "Onitoni Large (ACL); Luke Brooks (ACL) — back Round 1; Joey Walsh (Jaw) — back Next Season; Kobe Hetherington (Biceps) — back Next Season"
     },
     {
       "name": "Storm",
@@ -276,7 +276,7 @@ window.NRL_DATA = {
         "PF": 272,
         "PA": 302
       },
-      "news": "Xavier Coates (Achilles) — back Next Season; Jack Howarth (Shoulder) — back Next Season"
+      "news": "Xavier Coates (Achilles); Bronson Xerri (ACL); Jack Howarth (Shoulder) — back Next Season"
     },
     {
       "name": "Raiders",
@@ -302,7 +302,7 @@ window.NRL_DATA = {
         "PF": 289,
         "PA": 344
       },
-      "news": "Zac Hosking (Hamstring) — back Next Season; Savelio Tamale (Knee) — back Next Season; Hudson Young (Achilles) — back Next Season"
+      "news": "Hudson Young (Achilles) — back Next Season; Savelio Tamale (Knee) — back Next Season; Zac Hosking (Hamstring) — back Next Season"
     },
     {
       "name": "Bulldogs",
@@ -328,7 +328,7 @@ window.NRL_DATA = {
         "PF": 252,
         "PA": 308
       },
-      "news": null
+      "news": "Jeral Skelton (Achilles); Connor Votano (Calf) — back Pre-Season Challenge"
     },
     {
       "name": "Eels",
@@ -354,7 +354,7 @@ window.NRL_DATA = {
         "PF": 239,
         "PA": 364
       },
-      "news": "Matt Doorey (Knee) — back Next Season; J'maine Hopgood (ACL) — back Next Season; Mitchell Moses (Calf) — back Next Season"
+      "news": "Mitchell Moses (Calf) — back Round 1; J'maine Hopgood (ACL) — back Next Season; Matt Doorey (Knee) — back Next Season"
     },
     {
       "name": "Broncos",
@@ -380,7 +380,7 @@ window.NRL_DATA = {
         "PF": 235,
         "PA": 326
       },
-      "news": "Cory Paix (Shoulder) — back Next Season; Brendan Piakura (Concussion) — back Next Season; Preston Riki (Ankle) — back Next Season; Blake Mozer (Head knock) — back Next Season"
+      "news": "Cory Paix (Shoulder) — back Next Season; Preston Riki (Ankle) — back Next Season"
     },
     {
       "name": "Wests Tigers",
@@ -406,7 +406,7 @@ window.NRL_DATA = {
         "PF": 167,
         "PA": 360
       },
-      "news": "Adam Doueihi (Shoulder) — back Next Season; Royce Hunt (Pectoral) — back Next Season; Taylan May (Shoulder) — back Next Season; Kurt Mann (Groin) — back Next Season"
+      "news": "Taylan May (Knee); Samuela Fainu (Back) — back Round 1; Adam Doueihi (Shoulder) — back Round 1; Royce Hunt (Pectoral) — back Next Season"
     },
     {
       "name": "Titans",
@@ -432,7 +432,7 @@ window.NRL_DATA = {
         "PF": 272,
         "PA": 311
       },
-      "news": "Mawene Hiroti (Knee) — back Next Season; Jaylan De Groot (Knee) — back Next Season; Brock Gray (ACL) — back Next Season; Zane Harrison (Hamstring) — back Next Season; Oliver Pascoe (Concussion) — back Next Season; Jensen Taumoepeau (Ankle) — back Next Season"
+      "news": "Jaylan De Groot (Knee) — back Next Season; Zane Harrison (Hamstring) — back Next Season; Jensen Taumoepeau (Ankle) — back Next Season"
     },
     {
       "name": "Dragons",
@@ -458,7 +458,7 @@ window.NRL_DATA = {
         "PF": 190,
         "PA": 317
       },
-      "news": "Hayden Buchanan (Shoulder) — back Next Season; Clinton Gutherson (Knee) — back Next Season"
+      "news": "Hayden Buchanan (Shoulder) — back Pre-Season Challenge"
     }
   ],
   "fixtures": [
@@ -484,7 +484,32 @@ window.NRL_DATA = {
     }
   ],
   "byeTeams": [],
-  "generatedAt": "2026-12-14T19:46:14+11:00",
-  "changes": [],
-  "changesSince": "2026-12-14T14:49:52+11:00"
+  "generatedAt": "2026-12-15T08:00:14+11:00",
+  "changes": [
+    {
+      "id": "r31-NEW-fit-kalyn-ponga",
+      "fixture": "SYD-NEW",
+      "team": "NEW",
+      "cat": "injury",
+      "sev": 2,
+      "dir": "up",
+      "text": "Knights: Kalyn Ponga is off the injury list.",
+      "pts": 3.7,
+      "ts": "2026-12-15T08:00:14+11:00",
+      "rnd": 31
+    },
+    {
+      "id": "r31-NEW-fit-phoenix-crossland",
+      "fixture": "SYD-NEW",
+      "team": "NEW",
+      "cat": "injury",
+      "sev": 2,
+      "dir": "up",
+      "text": "Knights: Phoenix Crossland is off the injury list.",
+      "pts": 3.2,
+      "ts": "2026-12-15T08:00:14+11:00",
+      "rnd": 31
+    }
+  ],
+  "changesSince": "2026-12-14T19:46:14+11:00"
 };
