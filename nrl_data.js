@@ -42,7 +42,7 @@ window.NRL_DATA = {
         "PF": 335,
         "PA": 193
       },
-      "news": "Nathan Cleary (Leg); Isaah Yeo (Pectoral); Blaize Talagi (Achilles) — back Next Season"
+      "news": "Isaah Yeo (Pectoral); Nathan Cleary (Leg); Blaize Talagi (Achilles) — back Next Season"
     },
     {
       "name": "Warriors",
@@ -68,7 +68,7 @@ window.NRL_DATA = {
         "PF": 371,
         "PA": 196
       },
-      "news": "Tanah Boyd (ACL) — back Next Season; Jackson Ford (Ankle) — back Next Season; Chanel Harris-Tavita (Hamstring) — back Next Season"
+      "news": "Jackson Ford (Ankle) — back Next Season; Chanel Harris-Tavita (Hamstring) — back Next Season; Tanah Boyd (ACL) — back Next Season"
     },
     {
       "name": "Dolphins",
@@ -250,7 +250,7 @@ window.NRL_DATA = {
         "PF": 354,
         "PA": 277
       },
-      "news": "Onitoni Large (ACL); Luke Brooks (ACL) — back Round 1; Joey Walsh (Jaw) — back Next Season; Kobe Hetherington (Biceps) — back Next Season"
+      "news": "Onitoni Large (ACL); Joey Walsh (Jaw) — back Round 1; Luke Brooks (ACL) — back Round 1; Kobe Hetherington (Biceps) — back Next Season"
     },
     {
       "name": "Storm",
@@ -406,7 +406,7 @@ window.NRL_DATA = {
         "PF": 167,
         "PA": 360
       },
-      "news": "Taylan May (Knee); Samuela Fainu (Back) — back Round 1; Adam Doueihi (Shoulder) — back Round 1; Royce Hunt (Pectoral) — back Next Season"
+      "news": "Taylan May (Knee); Adam Doueihi (Shoulder) — back Round 1; Samuela Fainu (Back) — back Round 1; Royce Hunt (Pectoral) — back Next Season"
     },
     {
       "name": "Titans",
@@ -432,7 +432,7 @@ window.NRL_DATA = {
         "PF": 272,
         "PA": 311
       },
-      "news": "Jaylan De Groot (Knee) — back Next Season; Zane Harrison (Hamstring) — back Next Season; Jensen Taumoepeau (Ankle) — back Next Season"
+      "news": "Jaylan De Groot (Knee) — back Next Season; Zane Harrison (Hamstring) — back Pre-Season Challenge"
     },
     {
       "name": "Dragons",
@@ -484,7 +484,7 @@ window.NRL_DATA = {
     }
   ],
   "byeTeams": [],
-  "generatedAt": "2026-12-16T06:37:12+11:00",
+  "generatedAt": "2026-12-16T13:29:25+11:00",
   "changes": [
     {
       "id": "r31-NEW-fit-kalyn-ponga",
