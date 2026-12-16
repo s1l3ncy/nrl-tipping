@@ -484,32 +484,7 @@ window.NRL_DATA = {
     }
   ],
   "byeTeams": [],
-  "generatedAt": "2026-12-16T19:59:34+11:00",
-  "changes": [
-    {
-      "id": "r31-NEW-fit-kalyn-ponga",
-      "fixture": "SYD-NEW",
-      "team": "NEW",
-      "cat": "injury",
-      "sev": 2,
-      "dir": "up",
-      "text": "Knights: Kalyn Ponga is off the injury list.",
-      "pts": 3.7,
-      "ts": "2026-12-15T08:00:14+11:00",
-      "rnd": 31
-    },
-    {
-      "id": "r31-NEW-fit-phoenix-crossland",
-      "fixture": "SYD-NEW",
-      "team": "NEW",
-      "cat": "injury",
-      "sev": 2,
-      "dir": "up",
-      "text": "Knights: Phoenix Crossland is off the injury list.",
-      "pts": 3.2,
-      "ts": "2026-12-15T08:00:14+11:00",
-      "rnd": 31
-    }
-  ],
-  "changesSince": "2026-12-15T08:00:14+11:00"
+  "generatedAt": "2026-12-16T20:13:23+11:00",
+  "changes": [],
+  "changesSince": "2026-12-16T19:59:34+11:00"
 };
