@@ -484,7 +484,7 @@ window.NRL_DATA = {
     }
   ],
   "byeTeams": [],
-  "generatedAt": "2026-12-16T13:29:25+11:00",
+  "generatedAt": "2026-12-16T19:59:34+11:00",
   "changes": [
     {
       "id": "r31-NEW-fit-kalyn-ponga",
