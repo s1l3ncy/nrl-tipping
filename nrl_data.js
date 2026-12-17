@@ -68,7 +68,7 @@ window.NRL_DATA = {
         "PF": 371,
         "PA": 196
       },
-      "news": "Jackson Ford (Ankle) — back Next Season; Chanel Harris-Tavita (Hamstring) — back Next Season; Tanah Boyd (ACL) — back Next Season"
+      "news": "Will Warbrick (Achilles); Tanah Boyd (ACL) — back Next Season; Jackson Ford (Ankle) — back Next Season; Chanel Harris-Tavita (Hamstring) — back Next Season"
     },
     {
       "name": "Dolphins",
@@ -276,7 +276,7 @@ window.NRL_DATA = {
         "PF": 272,
         "PA": 302
       },
-      "news": "Xavier Coates (Achilles); Bronson Xerri (ACL); Jack Howarth (Shoulder) — back Next Season"
+      "news": "Bronson Xerri (ACL); Xavier Coates (Achilles); Jack Howarth (Shoulder) — back Next Season"
     },
     {
       "name": "Raiders",
@@ -302,7 +302,7 @@ window.NRL_DATA = {
         "PF": 289,
         "PA": 344
       },
-      "news": "Hudson Young (Achilles) — back Next Season; Savelio Tamale (Knee) — back Next Season; Zac Hosking (Hamstring) — back Next Season"
+      "news": "Hudson Young (Achilles) — back Next Season; Zac Hosking (Hamstring) — back Next Season"
     },
     {
       "name": "Bulldogs",
@@ -354,7 +354,7 @@ window.NRL_DATA = {
         "PF": 239,
         "PA": 364
       },
-      "news": "Mitchell Moses (Calf) — back Round 1; J'maine Hopgood (ACL) — back Next Season; Matt Doorey (Knee) — back Next Season"
+      "news": "J'maine Hopgood (ACL) — back Round 1; Mitchell Moses (Calf) — back Round 1; Matt Doorey (Knee) — back Next Season; Isaiah Iongi (Knee) — back Pre-Season Challenge"
     },
     {
       "name": "Broncos",
@@ -458,7 +458,7 @@ window.NRL_DATA = {
         "PF": 190,
         "PA": 317
       },
-      "news": "Hayden Buchanan (Shoulder) — back Pre-Season Challenge"
+      "news": "Luke Metcalf (Hamstring) — back Pre-Season Challenge; Hayden Buchanan (Shoulder) — back Pre-Season Challenge"
     }
   ],
   "fixtures": [
@@ -484,7 +484,7 @@ window.NRL_DATA = {
     }
   ],
   "byeTeams": [],
-  "generatedAt": "2026-12-17T12:05:07+11:00",
+  "generatedAt": "2026-12-17T16:59:51+11:00",
   "changes": [],
-  "changesSince": "2026-12-17T08:09:36+11:00"
+  "changesSince": "2026-12-17T12:05:07+11:00"
 };
