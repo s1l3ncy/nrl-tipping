@@ -146,7 +146,7 @@ window.NRL_DATA = {
         "PF": 320,
         "PA": 323
       },
-      "news": "Braydon Trindall (Shoulder) — back Pre-Season Challenge"
+      "news": "Toby Rudolf (Knee) — back Pre-Season Challenge; Braydon Trindall (Shoulder) — back Pre-Season Challenge"
     },
     {
       "name": "Rabbitohs",
@@ -484,7 +484,7 @@ window.NRL_DATA = {
     }
   ],
   "byeTeams": [],
-  "generatedAt": "2026-12-18T10:05:05+11:00",
+  "generatedAt": "2026-12-18T16:30:42+11:00",
   "changes": [],
-  "changesSince": "2026-12-18T07:37:09+11:00"
+  "changesSince": "2026-12-18T10:05:05+11:00"
 };
