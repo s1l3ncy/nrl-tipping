@@ -200,7 +200,7 @@ window.NRL_PLAYERS = {
   "jaimin jolliffe": {"pos": "Prop", "pct": 35.7},
   "jaiyden hunt": {"pos": "Prop", "pct": 32.4},
   "jake averillo": {"pos": "Centre", "pct": 62.6},
-  "jake clifford": {"pos": "Five-eighth", "pct": 58.5},
+  "jake clifford": {"pos": "Five-eighth", "pct": 58.6},
   "jake clydsdale": {"pos": "Prop", "pct": 25.5},
   "jake elliott": {"pos": "Five-eighth", "pct": 25.9},
   "jake simpkin": {"pos": "Hooker", "pct": 45.0},
