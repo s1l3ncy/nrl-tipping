@@ -3,7 +3,7 @@
  * full-time grading is identical on every device and can never use hindsight.
  * An entry stops changing the moment its game kicks off. */
 window.NRL_TIPLOG = {
- "updated": "2026-12-21T05:49:32.275Z",
+ "updated": "2026-12-21T17:57:44.173Z",
  "tips": [
   {
    "season": 2026,
