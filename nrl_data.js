@@ -484,7 +484,7 @@ window.NRL_DATA = {
     }
   ],
   "byeTeams": [],
-  "generatedAt": "2026-12-25T11:19:25+11:00",
+  "generatedAt": "2026-12-25T22:36:48+11:00",
   "changes": [],
-  "changesSince": "2026-12-25T10:47:22+11:00"
+  "changesSince": "2026-12-25T11:19:25+11:00"
 };
