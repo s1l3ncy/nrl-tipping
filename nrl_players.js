@@ -185,7 +185,7 @@ window.NRL_PLAYERS = {
   "jack howarth": {"pos": "Centre", "pct": 57.5},
   "jack todd": {"pos": "Lock", "pct": 22.9},
   "jack wighton": {"pos": "Centre", "pct": 60.5},
-  "jack williams": {"pos": "Prop", "pct": 56.5},
+  "jack williams": {"pos": "Prop", "pct": 56.6},
   "jackson ford": {"pos": "Prop", "pct": 72.6},
   "jacob halangahu": {"pos": "Second-row", "pct": 26.7},
   "jacob kiraz": {"pos": "Winger", "pct": 59.7},
