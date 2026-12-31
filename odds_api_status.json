@@ -1,11 +1,11 @@
 {
   "state": "ok",
   "httpStatus": 200,
-  "remaining": 358,
-  "used": 142,
-  "fetched": "2026-12-31T17:36:32",
+  "remaining": 357,
+  "used": 143,
+  "fetched": "2027-01-01T03:29:18",
   "eventsReturned": 18,
-  "fixturesPriced": 0,
-  "bookQuotes": 0,
+  "fixturesPriced": 6,
+  "bookQuotes": 48,
   "_comment": "How the odds fetch went this run. Regenerated every run by cloud_fetch.py — do not hand-edit. Contains NO API key."
 }

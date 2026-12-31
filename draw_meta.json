@@ -1,14 +1,49 @@
 {
   "_comment": "Venue / host city / kick-off for the round below, from nrl.com's own draw payload. kickoffUtc is a UTC instant; parse_nrl.py converts it to the ground's local time and emits fixture.tz. Regenerated every run by cloud_fetch.py — do not hand-edit.",
-  "season": 2026,
-  "round": 31,
+  "season": 2027,
+  "round": 1,
   "source": "nrl.com",
-  "fetched": "2026-12-31T17:36:32",
+  "fetched": "2027-01-01T03:29:18",
   "fixtures": {
-    "SYD-NEW": {
-      "venue": "Accor Stadium",
+    "PAR-GLD": {
+      "venue": "Allegiant Stadium",
+      "city": "Las Vegas",
+      "kickoffUtc": "2027-02-28T02:15:00Z"
+    },
+    "MEL-WST": {
+      "venue": "Allegiant Stadium",
+      "city": "Las Vegas",
+      "kickoffUtc": "2027-02-28T04:30:00Z"
+    },
+    "SYD-BRI": {
+      "venue": "Allianz Stadium",
       "city": "Sydney",
-      "kickoffUtc": "2026-10-04T08:30:00Z"
+      "kickoffUtc": "2027-03-04T09:00:00Z"
+    },
+    "NZW-CAN": {
+      "venue": "Go Media Stadium",
+      "city": "Auckland",
+      "kickoffUtc": "2027-03-05T07:00:00Z"
+    },
+    "STI-NQL": {
+      "venue": "St George Venues Jubilee Stadium",
+      "city": "Kogarah",
+      "kickoffUtc": "2027-03-05T09:00:00Z"
+    },
+    "DOL-CRO": {
+      "venue": "Kayo Stadium",
+      "city": "Redcliffe",
+      "kickoffUtc": "2027-03-06T06:30:00Z"
+    },
+    "NEW-PEN": {
+      "venue": "McDonald Jones Stadium",
+      "city": "Newcastle",
+      "kickoffUtc": "2027-03-06T08:35:00Z"
+    },
+    "CBR-SOU": {
+      "venue": "GIO Stadium",
+      "city": "Canberra",
+      "kickoffUtc": "2027-03-07T07:15:00Z"
     }
   }
 }
