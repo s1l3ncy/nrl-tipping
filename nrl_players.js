@@ -388,6 +388,7 @@ window.NRL_PLAYERS = {
   "michael asomua": {"pos": "Winger", "pct": 23.5},
   "michael gabrael": {"pos": "Centre", "pct": 20.6},
   "michael molo": {"pos": "Prop", "pct": 29.0},
+  "mikolaj oledzki": {"pos": "Prop", "pct": 0.0},
   "mitch kenny": {"pos": "Hooker", "pct": 65.7},
   "mitchell barnett": {"pos": "Prop", "pct": 69.1},
   "mitchell moses": {"pos": "Halfback", "pct": 65.0},
