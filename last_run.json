@@ -1,8 +1,8 @@
 {
-  "sydney": "2027-01-01 23:54:06 AEDT",
-  "utc": "2027-01-01T12:54:06+00:00",
+  "sydney": "2027-01-02 04:16:42 AEDT",
+  "utc": "2027-01-01T17:16:42+00:00",
   "trigger": "schedule",
-  "runNumber": "928",
+  "runNumber": "929",
   "playersRated": 534,
   "playersRatedFullName": 534,
   "clubsWithLineups": 2,
@@ -14,11 +14,11 @@
   "fixturesWithTz": 8,
   "fixturesWithVenue": 8,
   "changeEntries": 0,
-  "changesSince": "2027-01-01T12:26:14+11:00",
+  "changesSince": "2027-01-01T23:53:58+11:00",
   "dataRound": 1,
   "oddsApiState": "ok",
-  "oddsApiRemaining": 497,
-  "oddsApiUsed": 3,
+  "oddsApiRemaining": 496,
+  "oddsApiUsed": 4,
   "oddsApiHttp": 200,
   "oddsApiBookQuotes": 48
 }

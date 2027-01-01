@@ -11,7 +11,7 @@
 // Time-sensitive fields (odds, news) stay null unless the optional
 // --odds/--injuries dumps are supplied that week.
 window.NRL_DATA = {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "season": 2026,
   "round": 1,
   "roundName": "Round 1",
@@ -608,7 +608,7 @@ window.NRL_DATA = {
   "byeTeams": [
     "MAN"
   ],
-  "generatedAt": "2027-01-01T23:53:58+11:00",
+  "generatedAt": "2027-01-02T04:16:37+11:00",
   "changes": [],
-  "changesSince": "2027-01-01T12:26:14+11:00"
+  "changesSince": "2027-01-01T23:53:58+11:00"
 };
