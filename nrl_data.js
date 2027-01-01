@@ -608,7 +608,7 @@ window.NRL_DATA = {
   "byeTeams": [
     "MAN"
   ],
-  "generatedAt": "2027-01-01T12:26:14+11:00",
+  "generatedAt": "2027-01-01T23:53:58+11:00",
   "changes": [],
-  "changesSince": "2027-01-01T11:56:24+11:00"
+  "changesSince": "2027-01-01T12:26:14+11:00"
 };
