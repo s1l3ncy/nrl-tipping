@@ -1,5 +1,5 @@
 # Round 1 head-to-head odds, median of the Australian books via The Odds API.
-# Fetched 2027-01-02T04:16:32. Decimal odds; a fixture is omitted entirely until its market opens.
+# Fetched 2027-01-02T09:18:28. Decimal odds; a fixture is omitted entirely until its market opens.
 # Median of 8 Australian bookmaker(s) per price (48 book quotes across 6 fixtures).
 Roosters v Broncos: 1.48 / 2.68
 Warriors v Bulldogs: 1.44 / 2.75
