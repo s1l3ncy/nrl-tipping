@@ -3,7 +3,7 @@
  * full-time grading is identical on every device and can never use hindsight.
  * An entry stops changing the moment its game kicks off. */
 window.NRL_TIPLOG = {
- "updated": "2026-12-31T16:46:18.608Z",
+ "updated": "2027-01-01T00:56:37.159Z",
  "tips": [
   {
    "season": 2026,
@@ -11,11 +11,11 @@ window.NRL_TIPLOG = {
    "home": "CBR",
    "away": "SOU",
    "tip": "SOU",
-   "prob": 51,
+   "prob": 50,
    "mkt": 50,
-   "why": "Built on Raiders missing Hudson Young and 1 more, plus Rabbitohs rating the stronger side. Rabbitohs missing Cody Walker and 1 more pulls it back. The bookies lean the other way, which reins the tip in.",
+   "why": "Built on Rabbitohs rating the stronger side, plus Raiders missing Hudson Young and 1 more. Rabbitohs missing Cody Walker and 1 more pulls it back. The bookies lean the other way, which reins the tip in.",
    "ko": "2027-03-07T18:15:00+11:00",
-   "ts": "2026-12-31T16:46:18.608Z"
+   "ts": "2027-01-01T00:56:37.159Z"
   },
   {
    "season": 2026,
@@ -27,7 +27,7 @@ window.NRL_TIPLOG = {
    "mkt": 62,
    "why": "Mostly Dolphins rating the stronger side, plus Sharks sweating on Braydon Trindall and 1 more. The bookies read it the same way.",
    "ko": "2027-03-06T16:30:00+10:00",
-   "ts": "2026-12-31T16:46:18.608Z"
+   "ts": "2027-01-01T00:56:37.159Z"
   },
   {
    "season": 2026,
@@ -35,11 +35,11 @@ window.NRL_TIPLOG = {
    "home": "MEL",
    "away": "WST",
    "tip": "MEL",
-   "prob": 65,
+   "prob": 72,
    "mkt": null,
-   "why": "Mostly Storm rating the stronger side, plus Wests Tigers sweating on Taylan May and 1 more. Storm missing Jack Howarth and 2 more pulls it back.",
+   "why": "Mostly Storm rating the stronger side, plus Wests Tigers missing Royce Hunt and 1 more. Storm missing Jack Howarth and 2 more pulls it back.",
    "ko": "2027-02-27T20:30:00-08:00",
-   "ts": "2026-12-31T16:46:18.608Z"
+   "ts": "2027-01-01T00:56:37.159Z"
   },
   {
    "season": 2026,
@@ -47,11 +47,11 @@ window.NRL_TIPLOG = {
    "home": "NEW",
    "away": "PEN",
    "tip": "NEW",
-   "prob": 52,
+   "prob": 51,
    "mkt": 51,
-   "why": "Built on Panthers missing Blaize Talagi and 2 more. Knights sweating on Dylan Brown and 1 more pulls it back (and more). The bookies read it the same way.",
+   "why": "Mostly Panthers sweating on Nathan Cleary and 2 more. Panthers rating the stronger side pulls it back (and more). The bookies read it the same way.",
    "ko": "2027-03-06T19:35:00+11:00",
-   "ts": "2026-12-31T16:46:18.608Z"
+   "ts": "2027-01-01T00:56:37.159Z"
   },
   {
    "season": 2026,
@@ -59,11 +59,11 @@ window.NRL_TIPLOG = {
    "home": "NZW",
    "away": "CAN",
    "tip": "NZW",
-   "prob": 65,
+   "prob": 64,
    "mkt": 66,
    "why": "Built on Warriors rating the stronger side, plus Bulldogs sweating on Connor Votano and 1 more. Warriors missing Tanah Boyd and 3 more pulls it back. The bookies read it the same way.",
    "ko": "2027-03-05T20:00:00+13:00",
-   "ts": "2026-12-31T16:46:18.608Z"
+   "ts": "2027-01-01T00:56:37.159Z"
   },
   {
    "season": 2026,
@@ -71,11 +71,11 @@ window.NRL_TIPLOG = {
    "home": "PAR",
    "away": "GLD",
    "tip": "PAR",
-   "prob": 59,
+   "prob": 60,
    "mkt": null,
-   "why": "Built on Eels rating the stronger side, plus Titans missing Jaylan De Groot and 1 more. Eels sweating on Isaiah Iongi and 1 more pulls it back.",
+   "why": "Mostly Eels rating the stronger side, plus Titans missing Jaylan De Groot and 1 more. Eels missing Matt Doorey and 1 more pulls it back.",
    "ko": "2027-02-27T18:15:00-08:00",
-   "ts": "2026-12-31T16:46:18.608Z"
+   "ts": "2027-01-01T00:56:37.159Z"
   },
   {
    "season": 2026,
@@ -85,9 +85,9 @@ window.NRL_TIPLOG = {
    "tip": "NQL",
    "prob": 52,
    "mkt": 46,
-   "why": "Mostly Cowboys rating the stronger side, plus Dragons sweating on Luke Metcalf and 1 more. The bookies lean the other way, which reins the tip in.",
+   "why": "Mostly Cowboys rating the stronger side, plus Dragons sweating on Hayden Buchanan and 1 more. The bookies lean the other way, which reins the tip in.",
    "ko": "2027-03-05T20:00:00+11:00",
-   "ts": "2026-12-31T16:46:18.608Z"
+   "ts": "2027-01-01T00:56:37.159Z"
   },
   {
    "season": 2026,
@@ -95,11 +95,11 @@ window.NRL_TIPLOG = {
    "home": "SYD",
    "away": "BRI",
    "tip": "SYD",
-   "prob": 69,
+   "prob": 68,
    "mkt": 64,
-   "why": "Mostly Roosters rating the stronger side, plus Broncos missing Cory Paix and 1 more. Roosters missing Lindsay Collins pulls it back. The bookies read it the same way.",
+   "why": "Mostly Roosters rating the stronger side, plus Broncos missing Preston Riki and 1 more. Roosters missing Lindsay Collins pulls it back. The bookies read it the same way.",
    "ko": "2027-03-04T20:00:00+11:00",
-   "ts": "2026-12-31T16:46:18.608Z"
+   "ts": "2027-01-01T00:56:37.159Z"
   },
   {
    "season": 2026,
