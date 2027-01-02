@@ -1,9 +1,9 @@
 {
   "state": "ok",
   "httpStatus": 200,
-  "remaining": 491,
-  "used": 9,
-  "fetched": "2027-01-03T00:59:41",
+  "remaining": 490,
+  "used": 10,
+  "fetched": "2027-01-03T02:24:23",
   "eventsReturned": 18,
   "fixturesPriced": 6,
   "bookQuotes": 48,
